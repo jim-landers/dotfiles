@@ -12,6 +12,7 @@ in
       imports = with inputs.self.modules.homeManager; [
         shell
         cli-tools
+        antigravity-desktop
       ];
       home.username = "${username}";
       home.packages = with pkgs; [

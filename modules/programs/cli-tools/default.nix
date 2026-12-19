@@ -10,6 +10,7 @@
         tmux
         neovim
         claude
+        antigravity-cli
       ];
     };
 }
