@@ -11,7 +11,8 @@
     modules = [
       inputs.nixos-wsl.nixosModules.default
       inputs.self.modules.nixos.home-manager
-      inputs.self.modules.nixos.land
+      inputs.self.modules.nixos.unstable-overlay
+      inputs.self.modules.nixos.wsl
 
       (
         { pkgs, ... }:
